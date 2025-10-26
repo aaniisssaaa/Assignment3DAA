@@ -1,0 +1,14 @@
+# Compiled class files
+out/
+*.class
+
+# IntelliJ workspace file (персональные настройки не коммитим)
+.idea/workspace.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+target/
